@@ -7,6 +7,7 @@ excerpt: 'The proliferation of AI-generated content has created an absurd commun
 date: 2025-11-06
 venue: 'IEEE DISTILL 2025 (co-located with IEEE TPS 2025)'
 paperurl: 'https://arxiv.org/abs/2511.04184'
+slidesurl: 'https://docs.google.com/presentation/d/1Ygf0szrdtaWA3k92yk3-mChd_w-T1jyQ/preview'
 arxiv: '2511.04184'
 share: false
 ---

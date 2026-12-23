@@ -15,9 +15,9 @@ redirect_from:
       {% if site.author.pronouns %}<p class="author__pronouns">{{ site.author.pronouns }}</p>{% endif %}
       {% if site.author.bio %}<p class="author__bio">{{ site.author.bio }}</p>{% endif %}
       <h2 class="about-heading">About me....</h2>
-      <p>Hi! I'm Mustafa, a Ph.D. student in Computer Science at Iowa State University, advised by Dr. Adarsh Krishnamurthy and Dr. Aditya Balu. I work with Dr. Adarsh in the Idea Lab, and I also collaborate closely with Dr. Chinmay and Dr. Zanhong. My research focuses on developing innovative approaches to Neural Radiance Fields (NeRF) for high-quality 3D scene reconstruction, emphasizing advanced segmentation techniques and self-supervised learning methods.</p>
+      <p>Hi! I'm Mustafa, a Ph.D. candidate in Computer Science at Iowa State University, advised by Dr. Adarsh Krishnamurthy and Dr. Aditya Balu. I work with Dr. Adarsh in the Idea Lab, and I also collaborate closely with Dr. Chinmay and Dr. Zanhong. My research focuses on developing innovative approaches to Neural Radiance Fields (NeRF) for high-quality 3D scene reconstruction, emphasizing advanced segmentation techniques and self-supervised learning methods.</p>
 
-      <p>I'm currently working on LLM-to-CAD model generation—building systems that translate natural language (and sketches) into editable, parametric CAD models with feature histories, constraints, and B-Rep/STEP outputs. This line of work led to <a href="https://idealab-isu.github.io/CRAFT/">CRAFT</a>, a corrective multi-agent framework for text-to-parametric CAD, accepted at <b>ICLAD 2026</b>. I'm now extending it with <b>VISTA-CAD</b>, which iteratively refines parametric CAD programs using visual feedback (manuscript in preparation). Beyond research, I actively enhance my coding and problem-solving skills through LeetCode and various programming challenges.</p>
+      <p>I'm currently working on LLM-to-CAD model generation—building systems that translate natural language (and sketches) into editable, parametric CAD models with feature histories, constraints, and B-Rep/STEP outputs. This line of work led to <a href="https://idealab-isu.github.io/CRAFT/">CRAFT</a>, a corrective multi-agent framework for text-to-parametric CAD, presented as an oral at <b>IEEE ICLAD 2026</b>. I'm now extending it with <a href="https://arxiv.org/abs/2612.02631">VISTA-CAD</a>, where a vision-language model proposes edits to a CAD program and a deterministic judge decides which ones to keep (under review at <i>Computer-Aided Design</i>). I also work on benchmarking foundation models for crop yield prediction, with a co-authored paper to appear at <b>KDD 2027</b>. Beyond research, I actively enhance my coding and problem-solving skills through LeetCode and various programming challenges.</p>
 
       <p>I believe in continuously learning something new every day, balancing hard work with fun and creativity along the way.</p>
 
@@ -96,13 +96,18 @@ redirect_from:
     <h2>Recent updates</h2>
     <div class="updates-block">
       <ul>
+        <li>Dec 1, 2026  Released <b>VISTA-CAD</b> on arXiv - <a href="https://arxiv.org/abs/2612.02631">VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification</a>; under review at <em>Computer-Aided Design</em> (Elsevier)</li>
+        <li>Nov 14, 2026  Paper accepted at <b>ACM SIGKDD 2027 (KDD '27)</b> - <a href="https://arxiv.org/abs/2611.19330">Benchmarking the State of AI for Crop Yield Forecasting: A Global Assessment Across Modeling Paradigms</a> <a href="https://wur-ai.github.io/AgML-CY-Bench-dashboard/">[project page]</a> <a href="https://github.com/WUR-AI/AgML-CY-Bench-Modeling">[code]</a></li>
+        <li>Nov 9, 2026  Won the <b>"Poster That Stood Out"</b> award for <b>VISTA-CAD</b> at the <a href="https://d4.cs.iastate.edu/event/2026/ai-student-research-symposium">Iowa State AI Student Research Symposium 2026</a> <a href="https://drive.google.com/file/d/1pzl28H2VQS-UoCytQsQzbawTkXTMwGGT/view?usp=sharing">[poster]</a></li>
+        <li>Fall 2026  Elected <b>GPSS Executive Conference Chair</b> and <b>CS Senator</b> at Iowa State's Graduate and Professional Student Senate, leading the <a href="https://www.gpss.iastate.edu/conference">annual graduate research conference</a> (Feb 24, 2027)</li>
+        <li>Sep 2026  Gave a <b>minisymposium talk</b> at <a href="https://aescape2026.usacm.org">AESCAPE 2026</a> (USACM), Irving, TX</li>
         <li>Aug 27, 2026  Launched the <b>CRAFT</b> project website - an interactive walkthrough of the framework, results, and generated CAD models <a href="https://idealab-isu.github.io/CRAFT/">[project page]</a></li>
-        <li>Jul 30, 2026  Gave an <b>oral presentation</b> of <b>CRAFT</b> at <b>IEEE ICLAD 2026</b>, Stanford University, Stanford, CA (Jul 30-31) <a href="https://idealab-isu.github.io/CRAFT/">[project page]</a></li>
+        <li>Jul 30, 2026  Gave an <b>oral presentation</b> of <b>CRAFT</b> at <b>IEEE ICLAD 2026</b>, Stanford University, Stanford, CA (Jul 30-31) <a href="https://docs.google.com/presentation/d/1NSe4Z8NGDvkqyn5Wd0xudYVhICpOyLB2/preview">[slides]</a> <a href="https://ieeexplore.ieee.org/abstract/document/11768123">[paper]</a> <a href="https://idealab-isu.github.io/CRAFT/">[project page]</a></li>
         <li>May 26, 2026  Paper accepted at <b>ICLAD 2026</b> (IEEE International Conference on LLM-Aided Design) - <a href="https://idealab-isu.github.io/CRAFT/">CRAFT: Corrective and Robust Multi-Agent Framework for Text-to-Parametric CAD</a></li>
         <li>May 21, 2026  Started <b>Jarvis-home</b> - my new fully local AI assistant project on NVIDIA Jetson Orin Nano; tracking active daily upgrades <a href="https://github.com/itsMustafamr/Jarvis-home">[repo]</a></li>
         <li>May 3, 2026  Won <b>3rd Place</b> at <a href="https://swan-hacks-spring-2026.devpost.com/">Swan Hacks Spring 2026</a> for <a href="https://devpost.com/software/celsius?ref_content=user-portfolio&ref_feature=in_progress"><em>narrAIt</em></a>; received an <b>NVIDIA Jetson Orin Nano</b></li>
         <li>Apr 18, 2026  <b>Winner, 2026 Applied AI Challenge</b> - AI-Assisted Making Award, for <em>Study Buddy</em> <a href="https://drive.google.com/file/d/1T2295TaWJTAw5y4iPtA4K95SfgqSBv1v/view?usp=sharing">[certificate]</a></li>
-        <li>May 2026  Completed M.S. in Artificial Intelligence, Iowa State University - Thesis: <em>Benchmarking Tabular Foundation Models for Agricultural Yield Prediction</em></li>
+        <li>May 2026  Completed M.S. in Artificial Intelligence, Iowa State University - Thesis: <em>Benchmarking Tabular Foundation Models for Agricultural Yield Prediction</em> <a href="https://www.proquest.com/openview/7a110c11c46bf9ec92aae8ef776fd39a/1?pq-origsite=gscholar&amp;cbl=18750&amp;diss=y">[thesis]</a></li>
         <li>Apr 8, 2026  Passed final Master's defense for my M.S. in AI</li>
         <li>Mar 19, 2026  Submitted a paper to ICLAD 2026 - CRAFT: Corrective and Robust Multi-Agent Framework for Text-to-Parametric CAD</li>
         <li>Mar 15, 2026  Presented poster at <b>NVIDIA GTC 2026</b>, San Jose, CA - <a href="https://drive.google.com/file/d/1-qs7N_WnKxkOgNpsu7IW01a5wmsZcqZM/view?usp=sharing">Natural Language to 3D Geometric CAD: A Multi-Agent LLM Framework for Design Synthesis Using Hierarchical Decomposition</a></li>
@@ -140,7 +145,7 @@ redirect_from:
       <a class="home-section__more" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a>
     </div>
     <div class="home-pubs">
-      {% for pub in home_pubs limit: 3 %}
+      {% for pub in home_pubs %}
         <article class="home-pub">
           <h3 class="home-pub__title"><a href="{{ pub.url | relative_url }}">{{ pub.title }}</a></h3>
           <p class="home-pub__venue"><i>{{ pub.venue }}</i> &middot; {{ pub.date | date: "%Y" }}</p>
@@ -149,6 +154,7 @@ redirect_from:
             {% if pub.paperurl %}<a href="{{ pub.paperurl }}" target="_blank" rel="noopener">Paper</a>{% endif %}
             {% if pub.codeurl %}<a href="{{ pub.codeurl }}" target="_blank" rel="noopener">Code</a>{% endif %}
             {% if pub.projecturl %}<a href="{{ pub.projecturl }}" target="_blank" rel="noopener">Project page</a>{% endif %}
+            {% if pub.slidesurl %}<a href="{{ pub.slidesurl }}" target="_blank" rel="noopener">Slides</a>{% endif %}
             <a href="{{ pub.url | relative_url }}">Details</a>
           </p>
         </article>
@@ -165,24 +171,15 @@ redirect_from:
 
     <h3 class="home-subhead">Experience</h3>
     <div class="cv-edu-item">
-      <span class="cv-edu-years">Aug 2026 - Dec 2026</span>
-      <div class="cv-edu-details">
-        <strong>AI Research Engineering Intern, Translational Research</strong><br>
-        <span class="cv-edu-institution"><i class="fa fa-building"></i> Multiple Myeloma Research Foundation (MMRF) - Remote, Norwalk, CT</span>
-        <ul>
-          <li>Building an agentic AI research copilot for the MMRF <strong>Virtual Lab</strong> platform (Gen3 data commons on <strong>AWS</strong>), turning natural-language research questions into cohort discovery and analysis over <strong>multi-omic and clinical myeloma datasets</strong> with LLMs, RAG, and platform APIs.</li>
-        </ul>
-      </div>
-    </div>
-    <div class="cv-edu-item">
       <span class="cv-edu-years">Aug 2024 - Present</span>
       <div class="cv-edu-details">
         <strong>Graduate Research Assistant</strong><br>
         <span class="cv-edu-institution"><i class="fa fa-university"></i> Iowa State University - Translational AI Center (IdeaLab), Ames, IA</span>
         <ul>
-          <li><strong>CRAFT</strong> (IEEE ICLAD 2026): six-agent <strong>LangGraph</strong> pipeline that turns natural language into parametric OpenSCAD, with RAG over 500+ CAD artifacts; raised compilation success from <strong>68% to 89%</strong> and schema pass rate from <strong>73% to 94%</strong>.</li>
-          <li><strong>VISTA-CAD</strong>: refining parametric CAD programs with visual feedback (manuscript in preparation).</li>
-          <li>TabPFN forecasting on industrial IoT (R² 0.881, ~100× faster training), NeRF pipelines, and distributed ML on university HPC (SLURM).</li>
+          <li><strong>CRAFT</strong> (IEEE ICLAD 2026, Oral): six-agent <strong>LangGraph</strong> pipeline that turns natural language into executable, editable parametric CAD; verifier-driven self-repair raised the OpenSCAD compile rate from <strong>68% to 89%</strong>.</li>
+          <li><strong>VISTA-CAD</strong> (under review at <em>Computer-Aided Design</em>): test-time refinement loop with a deterministic judge; raised mean IoU from <strong>0.44 to 0.57</strong> and cut Chamfer distance by <strong>42%</strong> over one-shot GPT-5.2 on 485 NopSCADlib parts.</li>
+          <li>Building a <strong>GRPO</strong> reinforcement-learning pipeline that fine-tunes a CAD vision-language model (InternVL3-8B) with a geometric reward.</li>
+          <li>Tabular foundation model benchmarks for crop yield (AAAI 2026 workshop, <strong>KDD 2027</strong>), NeRF pipelines, and distributed ML on university HPC (SLURM).</li>
         </ul>
       </div>
     </div>
@@ -204,7 +201,7 @@ redirect_from:
       <span class="cv-edu-years">Aug 2023 - Present</span>
       <div class="cv-edu-details">
         <strong>Ph.D. Candidate in Computer Science</strong><br>
-        <span class="cv-edu-institution"><i class="fa fa-university"></i> Iowa State University, Ames, IA &middot; GPA 3.93/4.00</span>
+        <span class="cv-edu-institution"><i class="fa fa-university"></i> Iowa State University, Ames, IA &middot; GPA 3.93/4.00 &middot; Expected Dec 2027</span>
       </div>
     </div>
     <div class="cv-edu-item">
@@ -231,11 +228,15 @@ redirect_from:
     <div class="home-skills">
       <div class="home-skills__group">
         <h3>LLM Systems</h3>
-        <ul><li>Multi-Agent Orchestration</li><li>RAG Pipelines</li><li>LangGraph</li><li>LangChain</li><li>Prompt Engineering</li><li>Fine-tuning &amp; Post-Training</li></ul>
+        <ul><li>Multi-Agent Orchestration</li><li>Tool / Function Calling</li><li>RAG Pipelines</li><li>FAISS Vector Search</li><li>LLM Evaluation &amp; Benchmarking</li><li>Prompt Engineering</li><li>RL Fine-tuning (GRPO)</li><li>LLM APIs (GPT, Claude, Gemini)</li></ul>
       </div>
       <div class="home-skills__group">
         <h3>ML / AI Frameworks</h3>
-        <ul><li>PyTorch</li><li>TensorFlow</li><li>JAX</li><li>Hugging Face Transformers</li></ul>
+        <ul><li>PyTorch</li><li>TensorFlow</li><li>JAX</li><li>Hugging Face Transformers</li><li>LangChain</li><li>LangGraph</li><li>vLLM</li></ul>
+      </div>
+      <div class="home-skills__group">
+        <h3>Vision &amp; 3D</h3>
+        <ul><li>NeRF</li><li>3D Gaussian Splatting</li><li>Depth Estimation</li><li>Point Clouds</li><li>Stable Diffusion</li><li>SAM2</li><li>OpenCV</li></ul>
       </div>
       <div class="home-skills__group">
         <h3>HPC &amp; Distributed</h3>
@@ -247,7 +248,7 @@ redirect_from:
       </div>
       <div class="home-skills__group">
         <h3>Languages</h3>
-        <ul><li>Python</li><li>C++</li><li>CUDA C/C++</li><li>SQL</li><li>Java</li><li>JavaScript</li><li>Swift</li><li>Bash</li></ul>
+        <ul><li>Python</li><li>C++</li><li>CUDA C/C++</li><li>SQL</li><li>Java</li><li>JavaScript</li><li>Swift</li><li>C#</li><li>Bash</li></ul>
       </div>
       <div class="home-skills__group">
         <h3>Infrastructure &amp; Tools</h3>
@@ -255,7 +256,7 @@ redirect_from:
       </div>
       <div class="home-skills__group">
         <h3>CAD &amp; Engineering</h3>
-        <ul><li>OpenSCAD</li><li>SolidWorks</li><li>ANSYS</li><li>FEA</li><li>CFD</li></ul>
+        <ul><li>OpenSCAD</li><li>CadQuery</li><li>OpenCascade</li><li>SolidWorks</li><li>ANSYS</li><li>FEA</li><li>CFD</li></ul>
       </div>
       <div class="home-skills__group">
         <h3>Data &amp; Visualization</h3>

@@ -8,8 +8,7 @@ date: 2024-08-23
 location: "Ames, Iowa, USA"
 share: false
 semesters:
-  - "Spring 2023"
-  - "Fall 2024"
+  - "Spring 2024"
 layout: teaching-course
 ppts:
   - label: "Lecture 1: Introduction"

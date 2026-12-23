@@ -4,16 +4,16 @@ layout: project
 date: 2025-06-11          # optional, but good for sorting
 image: "images/TraitViz.png"
 tags:
-  - 2D
-  - 3D
-  - Depth
-  - NYUD
-  - Pinhole camera
+  - Python
+  - Flask
+  - SciSpacy
+  - NLP
+  - NER
+  - PubMed
 repo_url: "https://github.com/itsMustafamr/Trait_viz"
 ---
 
-Advanced depth estimation and 3D reconstruction using RGBD data from pinhole cameras.
-Implements state-of-the-art algorithms on the NYUD dataset.
+A web app that pulls PubMed papers by ID or keyword, highlights genes, diseases, and traits using a SciSpacy NER model plus a custom trait dictionary, and draws interactive dependency parses.
 
 <!--more-->
 
